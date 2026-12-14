@@ -1,0 +1,6 @@
+@API.Dukkan_HostAddress = http://localhost:5196
+
+GET {{API.Dukkan_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
