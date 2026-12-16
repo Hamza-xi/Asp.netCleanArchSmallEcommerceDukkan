@@ -9,7 +9,7 @@ namespace Application.Dukkan.Interfaces
     {
         Task<IReadOnlyList<Product>> GetProductsAsync();
         Task<Product?> GetProductByIdAsync(int id);
-        Task<Product> AddAsync(Product product);
+        Task  AddAsync(Product product);
         void Update(Product product);
         void Delete(Product product);
 

@@ -1,4 +1,7 @@
 
+using Application.Dukkan.Interfaces;
+using Application.Dukkan.Services;
+using Infrastructure.Dukkan.Repositories;
 using Microsoft.EntityFrameworkCore;
 
 namespace API.Dukkan
@@ -19,6 +22,9 @@ namespace API.Dukkan
             {
                 options.UseSqlServer(builder.Configuration.GetConnectionString("DefaultConnection"));
             });
+
+            builder.Services.AddScoped<IProductRepository, ProductRepository>();
+            builder.Services.AddScoped<IProductService, ProductService>();
 
             var app = builder.Build();
 
