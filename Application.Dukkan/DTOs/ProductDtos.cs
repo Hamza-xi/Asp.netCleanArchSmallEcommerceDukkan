@@ -5,16 +5,15 @@ using System.Text;
 
 namespace Application.Dukkan.DTOs
 {
-    public record ProductDtos
-    {
+
         public record ProductDto(
-            int Id, string Name, string? Description, decimal Price, string ImageUrl, int CategoryId, string CategoryName);
+            int Id, string Name, string? Description, decimal Price, int StockQuantity, string CategoryName);
    
         public record ProductCreateDto(
-            string Name, string? Description, decimal Price, string StockQuantity, int CategoryId);
+            string Name, string? Description, decimal Price, int StockQuantity, int CategoryId);
 
         public record ProductUpdateDto(
-         string Name, string? Description, decimal Price, string StockQuantity, int CategoryId);
+         string Name, string? Description, decimal Price, int StockQuantity, int CategoryId);
 
-    }
+    
 }
